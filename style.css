@@ -246,6 +246,11 @@ a { color: inherit; text-decoration: none; }
     padding-bottom: 22px;
 }
 
+.resume-header-actions {
+    display: flex;
+    gap: 8px;
+}
+
 .resume-header p {
     margin: 0 0 4px;
     color: var(--blue);
@@ -270,7 +275,8 @@ a { color: inherit; text-decoration: none; }
     font-weight: 600;
 }
 
-.print-button {
+.print-button,
+.back-button {
     border: 1px solid var(--line);
     border-radius: 6px;
     padding: 8px 11px;
@@ -280,7 +286,8 @@ a { color: inherit; text-decoration: none; }
     font-weight: 800;
     cursor: pointer;
 }
-.print-button:hover { color: white; background: var(--blue); border-color: var(--blue); }
+.print-button:hover,
+.back-button:hover { color: white; background: var(--blue); border-color: var(--blue); }
 
 .resume-section {
     padding: 20px 0 4px;
@@ -386,7 +393,14 @@ a { color: inherit; text-decoration: none; }
     .resume-sidebar::after { content: ""; display: block; clear: both; }
     .resume-main { padding: 30px 22px; }
     .resume-header h1 { font-size: 34px; }
-    .print-button { position: fixed; right: 18px; bottom: 18px; z-index: 5; box-shadow: 0 8px 30px rgba(23,38,63,.22); }
+    .resume-header-actions {
+        position: fixed;
+        right: 18px;
+        bottom: 18px;
+        z-index: 5;
+    }
+    .print-button,
+    .back-button { box-shadow: 0 8px 30px rgba(23,38,63,.22); }
     .education-item { grid-template-columns: 70px 1fr; }
 }
 
